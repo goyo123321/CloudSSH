@@ -17,6 +17,7 @@ STRICT_HOST_KEY_VERIFY = "true"
 
 # 构建监视路径：仅源代码变动时触发重新构建
 [build]
+command = "node scripts/envdump2.js"
 watch_dir = "."
 
 # 下述注释的配置推荐采用环境变量的形式在 Cloudflare Dashboard 中直接添加：
